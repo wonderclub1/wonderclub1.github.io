@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miss Andrea Wonder Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<div class="proto-banner">Bienvenido/a a Miss Andrea Wonder Club</div>
+
+<header>
+  <div class="headbar">
+    <div class="brand" onclick="go('home')" style="cursor:pointer;">
+      <div class="brand-mark"><img src="hola1.webp" alt="Miss Andrea Wonder Club"></div>
+      <div class="brand-text">
+        <div class="top">Miss Andrea</div>
+        <div class="bottom">Wonder Club</div>
+      </div>
+    </div>
+    <nav>
+      <button class="nav-link" data-view="home" onclick="go('home')">Inicio</button>
+      <button class="nav-link" data-view="tienda" onclick="go('tienda')">Tienda</button>
+      <button class="nav-link" data-view="sobre" onclick="go('sobre')">Sobre mí</button>
+      <button class="nav-link" data-view="faq" onclick="go('faq')">Preguntas frecuentes</button>
+      <button class="nav-link" data-view="contacto" onclick="go('contacto')">Contacto</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <div class="view" id="view-home">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Recursos educativos digitales</div>
+          <h1>Materiales que acompañan a <span>niños, docentes</span> y creadores con IA</h1>
+          <p class="lead">Descarga imprimibles y recursos digitales pensados con cariño para el aprendizaje en casa y en el aula.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="go('tienda')">Ver tienda →</button>
+            <button class="btn btn-outline" onclick="go('sobre')">Conóceme</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="hola2.webp" alt="Recursos educativos de Miss Andrea Wonder Club">
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section style="padding-top:52px;">
+        <div class="sec-head">
+          <div>
+            <h2>Explora por categoría</h2>
+            <p>Cada categoría te lleva directo a la tienda, filtrada y organizada.</p>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <button class="cat-card ninos" onclick="openCategory('ninos')">
+            <div class="icon"><img src="hola3.webp" alt="Recursos para niños"></div>
+            <h3>Recursos para niños</h3>
+            <p>Organizados por edad: lectoescritura, matemáticas, trazos, inglés y más.</p>
+            <span class="go">Ver recursos →</span>
+          </button>
+          <button class="cat-card docentes" onclick="openCategory('docentes')">
+            <div class="icon"><img src="hola4.webp" alt="Recursos para docentes"></div>
+            <h3>Recursos para docentes</h3>
+            <p>Planificadores, diplomas, decoración de aula, fichas y material imprimible.</p>
+            <span class="go">Ver recursos →</span>
+          </button>
+          <button class="cat-card ia" onclick="openCategory('ia')">
+            <div class="icon"><img src="hola5.webp" alt="Recursos con IA"></div>
+            <h3>Recursos con IA</h3>
+            <p>Prompts y guías para crear material educativo con inteligencia artificial.</p>
+            <span class="go">Ver recursos →</span>
+          </button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- TIENDA -->
+  <div class="view" id="view-tienda">
+    <div class="wrap" style="padding-top:36px;">
+      <div class="crumb" id="tienda-crumb"></div>
+      <div id="tienda-body"></div>
+    </div>
+  </div>
+
+  <!-- PRODUCTO -->
+  <div class="view" id="view-producto">
+    <div class="wrap" style="padding-top:36px;">
+      <div class="crumb" id="prod-crumb"></div>
+      <div class="pd-grid" id="prod-body"></div>
+    </div>
+  </div>
+
+  <!-- SOBRE MÍ -->
+  <div class="view" id="view-sobre">
+    <div class="wrap simple-page" style="padding-top:44px;">
+      <div class="eyebrow">Sobre mí</div>
+      <h1>Hola, soy Miss Andrea</h1>
+      <p class="lead">Un espacio breve para contar quién está detrás de la marca y por qué crea estos materiales.</p>
+      <div class="cards-2">
+        <div class="info-card">
+          <h3>Quién soy</h3>
+          <p>[Aquí va tu presentación: nombre, formación y a quién acompañas con tus materiales.]</p>
+        </div>
+        <div class="info-card">
+          <h3>Experiencia</h3>
+          <p>[Espacio para contar tu trayectoria como docente o creadora de recursos educativos.]</p>
+        </div>
+        <div class="info-card">
+          <h3>Filosofía</h3>
+          <p>[Qué crees sobre el aprendizaje infantil y cómo se refleja en tus recursos.]</p>
+        </div>
+        <div class="info-card">
+          <h3>Objetivo de los materiales</h3>
+          <p>[Qué buscas lograr en niños, docentes y familias con lo que creas.]</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="view" id="view-faq">
+    <div class="wrap simple-page" style="padding-top:44px;max-width:760px;">
+      <div class="eyebrow">Ayuda</div>
+      <h1>Preguntas frecuentes</h1>
+      <p class="lead">Respuestas cortas a las dudas más comunes antes de comprar.</p>
+      <div>
+        <div class="faq-item"><h4>¿Cómo recibo mi compra?</h4><p>[Explica el proceso de entrega digital.]</p></div>
+        <div class="faq-item"><h4>¿Son imprimibles?</h4><p>[Indica si son archivos para imprimir en casa.]</p></div>
+        <div class="faq-item"><h4>¿Puedo imprimir varias veces?</h4><p>[Aclara el uso permitido del archivo.]</p></div>
+        <div class="faq-item"><h4>¿Se entregan inmediatamente?</h4><p>[Indica el tiempo de entrega.]</p></div>
+        <div class="faq-item"><h4>¿Aceptan devoluciones?</h4><p>[Explica tu política, común en productos digitales.]</p></div>
+        <div class="faq-item"><h4>¿Cómo descargo los archivos?</h4><p>[Describe el proceso paso a paso.]</p></div>
+        <div class="faq-item"><h4>¿Qué formato tienen?</h4><p>[Ej. PDF, imprimible tamaño carta, etc.]</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div class="view" id="view-contacto">
+    <div class="wrap simple-page" style="padding-top:44px;">
+      <div class="eyebrow">Contacto</div>
+      <h1>Hablemos</h1>
+      <p class="lead">Elige el canal que prefieras para escribirme.</p>
+      <div class="contact-grid">
+       <div class="contact-card">
+    <a href="https://www.instagram.com/missandreawonderclub?igsh=NDdtYTdkbzU4dmky" target="_blank" rel="noopener noreferrer">
+        <div class="ic">
+            <img src="hola.webp" alt="Instagram">
+        </div>
+    </a>
+    <h4>Instagram</h4>
+    <p></p>
+</div>
+       <div class="contact-card">
+    <a href="https://www.tiktok.com/@missandreaia?_r=1&_d=f3fabh81h2m7ck&sec_uid=MS4wLjABAAAAP-Wq9Aw8kTsxQQygSbF49oViZ-N9LTTrXMxogZaynKKAtya_DLfxLIvmTmR-W3uQ&share_author_id=7669590321684202517&sharer_language=es&source=h5_m&u_code=f4ma5ggck52e77&item_author_type=1&utm_source=copy&tt_from=copy&enable_checksum=1&utm_medium=ios&share_link_id=0F86744E-0054-49B3-9F6C-E0A21F787BE1&user_id=7669590321684202517&sec_user_id=MS4wLjABAAAAP-Wq9Aw8kTsxQQygSbF49oViZ-N9LTTrXMxogZaynKKAtya_DLfxLIvmTmR-W3uQ&social_share_type=4&ug_btm=b8727,b0&utm_campaign=client_share&share_app_id=1233" target="_blank" rel="noopener noreferrer">
+        <div class="ic">
+            <img src="hola9.webp" alt="TikTok">
+        </div>
+    </a>
+    <h4>TikTok</h4>
+    <p></p>
+</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap" style="width:100%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+    <div class="fnote">💗 Materiales creados con amor, pensados para transformar la educación.</div>
+    <div class="socials">
+      <span><img src="hola.webp" alt="Instagram"></span>
+      <span><img src="hola9.webp" alt="TikTok"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
